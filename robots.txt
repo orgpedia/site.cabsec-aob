@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ministry-evolution.orgpedia.in/sitemap.xml

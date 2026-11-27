@@ -1,0 +1,307 @@
+id,name,short,kind,from,to
+U001,Ministry of Commerce & Industry,Commerce & Industry,ministry,1952-05-13,1963-07-19
+U002,Ministry of Community Development,Community Development,ministry,1957-04-16,1961-01-14
+U002,Ministry of Community Development & Cooperation,Community Development & Cooperation,ministry,1961-01-14,1962-04-26
+U002,"Ministry of Community Development, Panchayati Raj and Co-operation","Community Development, Panchayati Raj and Co-operation",ministry,1962-04-26,1963-02-08
+U002,Ministry of Community Development and Co-operation,Community Development and Co-operation,ministry,1963-02-08,1966-01-25
+U003,Ministry of Defence,Defence,ministry,1961-01-14,
+U004,Ministry of Education,Education,ministry,1947-08-15,1957-04-16
+U004,Ministry of Education and Scientific Research,Education & Scientific Research,ministry,1957-04-16,1961-01-14
+U004,Ministry of Education,Education,ministry,1961-01-14,1969-02-18
+U004,Ministry of Education and Youth Services,Education and Youth Services,ministry,1969-02-18,1971-05-03
+U005,Ministry of External Affairs and Commonwealth Relations,External Affairs & Commonwealth Relations,ministry,1947-08-15,1950-01-26
+U005,Ministry of External Affairs,External Affairs,ministry,1950-01-26,
+U006,Ministry of Finance,Finance,ministry,1961-01-14,2002-07-02
+U006,Ministry of Finance and Company Affairs,Finance and Company Affairs,ministry,2002-07-02,2003-04-10
+U006,Ministry of Finance,Finance,ministry,2003-04-10,
+U007,Ministry of Food & Agriculture,Food & Agriculture,ministry,1961-01-14,1966-01-25
+U007,"Ministry of Food, Agriculture, Community Development and Cooperation","Food, Agriculture, Community Development and Cooperation",ministry,1966-01-25,1971-05-03
+U007,Ministry of Agriculture,Agriculture,ministry,1971-05-03,1974-10-11
+U007,Ministry of Agriculture and Irrigation,Agriculture and Irrigation,ministry,1974-10-11,1980-07-22
+U007,Ministry of Agriculture,Agriculture,ministry,1980-07-22,1985-01-04
+U007,Ministry of Agriculture and Rural Development,Agriculture and Rural Development,ministry,1985-01-04,1985-09-25
+U007,Ministry of Agriculture,Agriculture,ministry,1985-09-25,2015-08-27
+U007,Ministry of Agriculture and Farmers Welfare,Agriculture,ministry,2015-08-27,
+U008,Ministry of Health,Health,ministry,1961-01-14,1966-01-25
+U008,Ministry of Health and Family Planning,Health and Family Planning,ministry,1966-01-25,1968-02-12
+U008,"Ministry of Health, Family Planning and Urban Development","Health, Family Planning and Urban Development",ministry,1968-02-12,1969-02-18
+U008,"Ministry of Health and Family Planning, and Works Housing & Urban Development","Health and Family Planning, and Works Housing & Urban Development",ministry,1969-02-18,1971-05-03
+U009,Ministry of Home Affairs,Home Affairs,ministry,1961-01-14,
+U010,Ministry of Information & Broadcasting,Information & Broadcasting,ministry,1961-01-14,
+U011,Ministry of Irrigation & Power,Irrigation & Power,ministry,1961-01-14,1974-10-11
+U012,Ministry of Labour,Labour,ministry,1947-08-15,1957-04-16
+U012,Ministry of Labour & Employment,Labour & Employment,ministry,1957-04-16,1966-01-25
+U013,Ministry of Law,Law,ministry,1961-01-14,1971-05-03
+U013,Ministry of Law and Justice,Law and Justice,ministry,1971-05-03,1973-02-07
+U013,"Ministry of Law, Justice and Company Affairs","Law, Justice and Company Affairs",ministry,1973-02-07,1984-11-06
+U013,Ministry of Law and Justice,Law and Justice,ministry,1984-11-06,1991-07-05
+U013,"Ministry of Law, Justice and Company Affairs","Law, Justice and Company Affairs",ministry,1991-07-05,1996-07-26
+U013,Ministry of Law and Justice,Law and Justice,ministry,1996-07-26,1998-05-23
+U013,"Ministry of Law, Justice and Company Affairs","Law, Justice and Company Affairs",ministry,1998-05-23,2002-07-02
+U013,Ministry of Law and Justice,Law and Justice,ministry,2002-07-02,
+U014,Ministry of Railways,Railways,ministry,1961-01-14,1985-09-25
+U015,Ministry of Rehabilitation,Rehabilitation,ministry,1961-01-14,1962-04-09
+U016,Ministry of Scientific Research & Cultural Affairs,Scientific Research & Cultural Affairs,ministry,1961-01-14,1963-11-21
+U017,Ministry of Production,Production,ministry,1952-05-13,1957-04-16
+U017,"Ministry of Steel, Mines & Fuel","Steel, Mines & Fuel",ministry,1957-04-16,1962-04-09
+U018,Ministry of Transport,Transport,ministry,1947-08-15,1950-01-26
+U018,Ministry of Transport and Railways,Transport & Railways,ministry,1950-01-26,1957-04-16
+U018,Ministry of Transport & Communications,Transport & Communications,ministry,1957-04-16,1963-09-01
+U018,Ministry of Transport,Transport,ministry,1963-09-01,1966-01-25
+U019,"Ministry of Works, Housing & Supply","Works, Housing & Supply",ministry,1952-05-13,1962-11-15
+U019,Ministry of Works and Housing,Works and Housing,ministry,1962-11-15,1962-12-05
+U019,"Ministry of Works, Housing and Rehabilitation","Works, Housing and Rehabilitation",ministry,1962-12-05,1964-04-15
+U020,Department of Atomic Energy,Atomic Energy,department,1961-01-14,
+U021,Ministry of Parliamentary Affairs,Parliamentary Affairs,ministry,1950-05-06,1961-01-14
+U021,Department of Parliamentary Affairs,Parliamentary Affairs,department,1961-01-14,1985-01-04
+U021,Ministry of Parliamentary Affairs,Parliamentary Affairs,ministry,1985-01-04,1985-09-25
+U021,Ministry of Parliamentary Affairs and Tourism,Parliamentary Affairs and Tourism,ministry,1985-09-25,1986-05-12
+U022,Cabinet Secretariat,Cabinet Secretariat,office,1961-01-14,
+U023,President's Secretariat,President's Secretariat,office,1961-01-14,
+U024,Prime Minister's Secretariat,Prime Minister's Secretariat,office,1961-01-14,1979-08-18
+U025,Ministry of Planning and River Valley Schemes,Planning & River Valley Schemes,ministry,1952-05-13,1961-01-14
+U025,Planning Commission,Planning Commission,office,1961-01-14,1971-05-03
+U025,Ministry of Planning,Planning,ministry,1971-05-03,1991-07-05
+U025,Ministry of Planning and Programme Implementation,Planning and Programme Implementation,ministry,1991-07-05,1999-10-15
+U026,Ministry of Mines & Fuel,Mines & Fuel,ministry,1962-04-09,1963-11-21
+U027,Ministry of Steel & Heavy Industries,Steel & Heavy Industries,ministry,1962-04-09,1963-11-21
+U028,Ministry of Economic and Defence Co-ordination,Economic and Defence Co-ordination,ministry,1962-11-14,1963-09-01
+U028,Department of Supply,Supply,department,1963-09-01,1964-06-14
+U029,Ministry of Industry,Industry,ministry,1963-07-19,1964-06-14
+U029,Ministry of Industry and Supply,Industry and Supply,ministry,1964-06-14,1966-01-25
+U029,Ministry of Industry,Industry,ministry,1966-01-25,1967-03-14
+U029,Ministry of Industrial Development & Company Affairs,Industrial Development & Company Affairs,ministry,1967-03-14,1969-02-18
+U029,"Ministry of Industrial Development, Internal Trade and Company Affairs","Industrial Development, Internal Trade and Company Affairs",ministry,1969-02-18,1970-08-01
+U029,Ministry of Industrial Development and Internal Trade,Industrial Development and Internal Trade,ministry,1970-08-01,1971-05-03
+U029,Ministry of Industrial Development,Industrial Development,ministry,1971-05-03,1974-10-11
+U029,Ministry of Industry and Civil Supplies,Industry and Civil Supplies,ministry,1974-10-11,1976-08-23
+U029,Ministry of Industry,Industry,ministry,1976-08-23,1984-11-06
+U029,Ministry of Industry and Company Affairs,Industry and Company Affairs,ministry,1984-11-06,1985-09-25
+U029,Ministry of Industry,Industry,ministry,1985-09-25,1999-10-15
+U030,Ministry of International Trade,International Trade,ministry,1963-07-19,1964-06-14
+U030,Ministry of Commerce,Commerce,ministry,1964-06-14,1969-02-18
+U030,Ministry of Foreign Trade and Supply,Foreign Trade and Supply,ministry,1969-02-18,1969-11-11
+U030,Ministry of Foreign Trade,Foreign Trade,ministry,1969-11-11,1973-03-31
+U031,Department of Technical Development,Technical Development,department,1963-09-01,1964-06-14
+U032,Department of Posts and Telegraphs,Posts and Telegraphs,department,1963-09-01,1964-05-03
+U032,Department of Communications,Communications,department,1964-05-03,1971-05-03
+U032,Ministry of Communications,Communications,ministry,1971-05-03,2001-12-21
+U033,Ministry of Petroleum & Chemicals,Petroleum & Chemicals,ministry,1963-11-21,1969-02-18
+U034,"Ministry of Steel, Mines & Heavy Engineering","Steel, Mines & Heavy Engineering",ministry,1963-11-21,1964-06-14
+U034,Ministry of Steel and Mines,Steel and Mines,ministry,1964-06-14,1966-01-25
+U035,Ministry of Rehabilitation,Rehabilitation,ministry,1964-04-15,1966-01-25
+U036,Ministry of Works & Housing,Works & Housing,ministry,1964-04-15,1966-01-25
+U036,"Ministry of Works, Housing and Urban Development","Works, Housing and Urban Development",ministry,1966-01-25,1967-03-14
+U036,"Ministry of Works, Housing & Supply","Works, Housing & Supply",ministry,1967-03-14,1969-11-11
+U036,Ministry of Supply,Supply,ministry,1969-11-11,1971-05-03
+U036,Department of Supply,Supply,department,1971-05-03,1973-11-10
+U037,Ministry of Civil Aviation,Civil Aviation,ministry,1964-06-14,1966-01-25
+U038,Department of Social Security,Social Security,department,1964-06-14,1966-01-25
+U038,Department of Social Welfare,Social Welfare,department,1966-01-25,1985-09-25
+U039,Ministry of Iron and Steel,Iron and Steel,ministry,1966-01-25,1967-03-14
+U040,"Ministry of Labour, Employment and Rehabilitation","Labour, Employment and Rehabilitation",ministry,1966-01-25,1971-05-03
+U040,Ministry of Labour and Rehabilitation,Labour and Rehabilitation,ministry,1971-05-03,1973-11-10
+U041,Ministry of Mines and Metals,Mines and Metals,ministry,1966-01-25,1967-03-14
+U042,Ministry of Supply and Technical Development,Supply and Technical Development,ministry,1966-01-25,1966-03-25
+U042,"Ministry of Supply, Technical Development & Materials Planning","Supply, Technical Development & Materials Planning",ministry,1966-03-25,1967-03-14
+U043,Ministry of Transport and Aviation,Transport and Aviation,ministry,1966-01-25,1967-03-14
+U045,"Ministry of Steel, Mines & Metals","Steel, Mines & Metals",ministry,1967-03-14,1969-02-18
+U046,Ministry of Tourism & Civil Aviation,Tourism & Civil Aviation,ministry,1967-03-14,1982-09-06
+U046,Ministry of Civil Aviation,Civil Aviation,ministry,1982-09-06,1983-06-30
+U046,Ministry of Tourism and Civil Aviation,Tourism and Civil Aviation,ministry,1983-06-30,1985-09-25
+U047,Ministry of Transport & Shipping,Transport & Shipping,ministry,1967-03-14,1969-02-18
+U047,Ministry of Shipping and Transport,Shipping and Transport,ministry,1969-02-18,1985-09-25
+U048,Ministry of Petroleum and Chemicals and Mines & Metals,Petroleum and Chemicals and Mines & Metals,ministry,1969-02-18,1971-05-03
+U049,Ministry of Steel and Heavy Engineering,Steel and Heavy Engineering,ministry,1969-02-18,1971-05-03
+U050,Department of Company Affairs,Company Affairs,department,1970-08-01,1973-02-07
+U051,Ministry of Education and Social Welfare,Education and Social Welfare,ministry,1971-05-03,1979-09-17
+U052,Ministry of Health and Family Planning,Health and Family Planning,ministry,1971-05-03,1977-04-07
+U052,Ministry of Health and Family Welfare,Health and Family Welfare,ministry,1977-04-07,
+U053,Ministry of Petroleum and Chemicals,Petroleum and Chemicals,ministry,1971-05-03,1976-03-18
+U054,Ministry of Steel and Mines,Steel and Mines,ministry,1971-05-03,1979-08-10
+U054,"Ministry of Steel, Mines and Coal","Steel, Mines and Coal",ministry,1979-08-10,1980-07-22
+U054,Ministry of Steel and Mines,Steel and Mines,ministry,1980-07-22,1985-01-04
+U055,Ministry of Works and Housing,Works and Housing,ministry,1971-05-03,1985-09-25
+U055,Ministry of Urban Development,Urban Development,ministry,1985-09-25,1995-03-08
+U055,Ministry of Urban Affairs and Employment,Urban Affairs and Employment,ministry,1995-03-08,1999-04-09
+U055,Ministry of Urban Development,Urban Development,ministry,1999-04-09,2000-03-27
+U055,Ministry of Urban Development and Poverty Alleviation,Urban Development,ministry,2000-03-27,2004-07-27
+U055,Ministry of Urban Development,Urban Development,ministry,2004-07-27,2017-07-06
+U055,Ministry of Housing and Urban Affairs,Housing and Urban Affairs,ministry,2017-07-06,
+U056,Department of Culture,Culture,department,1971-05-03,1979-09-17
+U057,Department of Science and Technology,Science and Technology,department,1971-05-03,1975-02-14
+U058,Department of Electronics,Electronics,department,1971-06-17,1999-10-15
+U058,Ministry of Information Technology,Information Technology,ministry,1999-10-15,2001-12-21
+U059,Planning Commission,Planning Commission,office,1971-06-17,2015-03-21
+U060,Department of Space,Space,department,1972-07-18,
+U061,Ministry of Commerce,Commerce,ministry,1973-02-07,1978-02-09
+U062,Ministry of Heavy Industry,Heavy Industry,ministry,1973-02-07,1974-10-11
+U063,Ministry of Labour,Labour,ministry,1973-11-10,1982-09-06
+U063,Ministry of Labour and Rehabilitation,Labour and Rehabilitation,ministry,1982-09-06,1985-01-04
+U063,Ministry of Labour,Labour,ministry,1985-01-04,2004-07-27
+U063,Ministry of Labour and Employment,Labour and Employment,ministry,2004-07-27,
+U064,Ministry of Supply and Rehabilitation,Supply and Rehabilitation,ministry,1973-11-10,1982-09-06
+U064,Ministry of Supply,Supply,ministry,1982-09-06,1983-06-30
+U064,Department of Supply,Supply,department,1983-06-30,1985-01-04
+U065,Ministry of Energy,Energy,ministry,1974-10-11,1979-08-18
+U065,Ministry of Energy Department of Power,Energy Department of Power,ministry,1979-08-18,1980-07-22
+U065,Ministry of Energy,Energy,ministry,1980-07-22,1985-01-04
+U066,Department of Revenue and Banking,Revenue and Banking,department,1976-03-12,1985-09-25
+U067,Ministry of Chemicals and Fertilisers,Chemicals and Fertilisers,ministry,1976-03-18,1978-02-09
+U068,Ministry of Petroleum,Petroleum,ministry,1976-03-18,1978-02-09
+U069,Ministry of Civil Supplies and Cooperation,Civil Supplies and Cooperation,ministry,1976-08-23,1978-02-09
+U070,Department of Science and Technology,Science and Technology,department,1977-11-26,1985-01-04
+U070,Ministry of Science and Technology,Science and Technology,ministry,1985-01-04,
+U071,"Ministry of Commerce, Civil Supplies and Cooperation","Commerce, Civil Supplies and Cooperation",ministry,1978-02-09,1979-08-18
+U071,Ministry of Commerce and Civil Supplies,Commerce and Civil Supplies,ministry,1979-08-18,1980-07-22
+U072,"Ministry of Petroleum, Chemicals and Fertilizers","Petroleum, Chemicals and Fertilizers",ministry,1978-02-09,1982-09-06
+U074,Ministry of Rural Reconstruction,Rural Reconstruction,ministry,1979-08-18,1982-02-12
+U074,Ministry of Rural Development,Rural Development,ministry,1982-02-12,1985-01-04
+U075,Prime Minister's Office,Prime Minister's Office,office,1979-08-18,
+U076,Ministry of Education and Culture,Education and Culture,ministry,1979-09-17,1985-01-04
+U077,Ministry of Social Welfare,Social Welfare,ministry,1979-09-17,1985-01-04
+U077,Ministry of Social and Women's Welfare,Social and Women's Welfare,ministry,1985-01-04,1985-09-25
+U078,Ministry of Civil Supplies,Civil Supplies,ministry,1980-07-22,1983-06-30
+U078,Ministry of Food and Civil Supplies,Food and Civil Supplies,ministry,1983-06-30,1991-07-05
+U079,Ministry of Commerce,Commerce,ministry,1980-07-22,1985-01-04
+U079,Ministry of Commerce and Supply,Commerce and Supply,ministry,1985-01-04,1985-03-30
+U080,Ministry of Irrigation,Irrigation,ministry,1980-07-22,1985-01-04
+U082,Department of Environment,Environment,department,1980-11-01,1982-09-06
+U082,Department of Ecology,Ecology,department,1982-09-06,1982-09-14
+U082,Department of Environment,Environment,department,1982-09-14,1985-01-04
+U082,Ministry of Environment and Forests,Environment and Forests,ministry,1985-01-04,2014-07-31
+U082,"Ministry of Environment, Forest and Climate Change",Environment & Climate,ministry,2014-07-31,
+U083,Department of Ocean Development,Ocean Development,department,1982-02-12,2006-02-16
+U083,Ministry of Ocean Development,Ocean Development,ministry,2006-02-16,2006-07-12
+U083,Ministry of Earth Sciences,Earth Sciences,ministry,2006-07-12,
+U084,Ministry of Chemicals and Fertilizers,Chemicals and Fertilizers,ministry,1982-09-06,1985-09-25
+U085,Ministry of Tourism,Tourism,ministry,1982-09-06,1985-09-25
+U086,Department of Sports,Sports,department,1982-09-06,1985-01-04
+U086,Department of Youth Affairs and Sports,Youth Affairs and Sports,department,1985-01-04,1985-09-25
+U089,Ministry of Education,Education,ministry,1985-01-04,1985-09-25
+U090,Ministry of Irrigation and Power,Irrigation and Power,ministry,1985-01-04,1985-09-25
+U091,Ministry of Petroleum,Petroleum,ministry,1985-01-04,1985-09-25
+U091,Ministry of Petroleum and Natural Gas,Petroleum,ministry,1985-09-25,1989-12-06
+U091,Ministry of Petroleum and Chemicals,Petroleum and Chemicals,ministry,1989-12-06,1991-07-05
+U092,"Ministry of Steel, Mines and Coal","Steel, Mines and Coal",ministry,1985-01-04,1985-09-25
+U093,Department of Culture,Culture,department,1985-01-04,1985-08-13
+U093,Ministry of Cultural Affairs,Cultural Affairs,ministry,1985-08-13,1985-09-25
+U094,Department of Personnel and Administrative Reforms,Personnel and Administrative Reforms,department,1985-01-04,1985-03-15
+U094,"Ministry of Personnel and Training, Administrative Reforms and Public Grievances and Pension","Personnel and Training, Administrative Reforms and Public Grievances and Pension",ministry,1985-03-15,1985-12-01
+U094,"Ministry of Personnel, Public Grievances and Pensions",Personnel,ministry,1985-12-01,
+U095,Ministry of Commerce,Commerce,ministry,1985-03-30,1999-10-15
+U096,Ministry of Supply and Textiles,Supply and Textiles,ministry,1985-03-30,1985-09-25
+U097,Ministry of Energy,Energy,ministry,1985-09-25,1991-07-05
+U098,Ministry of Human Resource Development,Human Resource Development,ministry,1985-09-25,2020-08-14
+U098,Ministry of Education,Education,ministry,2020-08-14,
+U100,Ministry of Programme Implementation,Programme Implementation,ministry,1985-09-25,1991-07-05
+U101,Ministry of Steel and Mines,Steel and Mines,ministry,1985-09-25,1991-07-05
+U102,Ministry of Transport,Transport,ministry,1985-09-25,1986-10-29
+U103,Ministry of Water Resources,Water Resources,ministry,1985-09-25,2014-07-31
+U103,"Ministry of Water Resources, River Development and Ganga Rejuvenation",Water Resources & Ganga,ministry,2014-07-31,2019-06-14
+U103,Ministry of Jal Shakti,Jal Shakti,ministry,2019-06-14,
+U104,Ministry of Welfare,Welfare,ministry,1985-09-25,1998-05-23
+U104,Ministry of Social Justice and Empowerment,Social Justice,ministry,1998-05-23,
+U105,Ministry of Textiles,Textiles,ministry,1985-11-15,
+U106,Ministry of Parliamentary Affairs,Parliamentary Affairs,ministry,1986-05-12,
+U107,Ministry of Tourism,Tourism,ministry,1986-05-12,1988-10-05
+U108,Ministry of Civil Aviation,Civil Aviation,ministry,1986-10-29,1988-06-02
+U108,Ministry of Civil Aviation and Tourism,Civil Aviation and Tourism,ministry,1988-06-02,1989-12-26
+U109,Ministry of Railways,Railways,ministry,1986-10-29,
+U110,Ministry of Surface Transport,Surface Transport,ministry,1986-10-29,2004-01-06
+U111,Ministry of Food Processing Industries,Food Processing,ministry,1988-07-05,1999-10-15
+U113,Ministry of Civil Aviation,Civil Aviation,ministry,1989-12-26,1991-07-05
+U113,Ministry of Civil Aviation and Tourism,Civil Aviation and Tourism,ministry,1991-07-05,1998-05-23
+U113,Ministry of Civil Aviation,Civil Aviation,ministry,1998-05-23,
+U114,Ministry of Tourism,Tourism,ministry,1989-12-26,2000-03-27
+U115,Ministry of Chemicals & Fertilizers,Chemicals & Fertilizers,ministry,1991-07-05,
+U116,Ministry of Civil Supplies & Public Distribution,Civil Supplies & Public Distribution,ministry,1991-07-05,1991-12-04
+U116,"Ministry of Civil Supplies, Consumer Affairs and Public Distribution","Civil Supplies, Consumer Affairs and Public Distribution",ministry,1991-12-04,1997-06-04
+U117,Ministry of Coal,Coal,ministry,1991-07-05,1999-10-15
+U118,Ministry of Food,Food,ministry,1991-07-05,1997-06-04
+U119,Ministry of Mines,Mines,ministry,1991-07-05,1998-05-23
+U120,Ministry of Petroleum and Natural Gas,Petroleum,ministry,1991-07-05,
+U121,Ministry of Power and Non-Conventional Energy Sources,Power and Non-Conventional Energy Sources,ministry,1991-07-05,1992-07-02
+U122,Ministry of Rural Development,Rural Development,ministry,1991-07-05,1995-03-08
+U122,Ministry of Rural Areas and Employment,Rural Areas and Employment,ministry,1995-03-08,1999-04-09
+U122,Ministry of Rural Development,Rural Development,ministry,1999-04-09,
+U123,Ministry of Steel,Steel,ministry,1991-07-05,1998-05-23
+U124,Ministry of Non-conventional Energy Sources,Non-conventional Energy Sources,ministry,1992-07-02,2006-10-14
+U124,Ministry of New and Renewable Energy,New and Renewable Energy,ministry,2006-10-14,
+U125,Ministry of Power,Power,ministry,1992-07-02,
+U126,Department of Jammu and Kashmir Affairs,Jammu and Kashmir Affairs,department,1994-11-01,1998-05-27
+U127,Ministry of Food and Consumer Affairs,Food and Consumer Affairs,ministry,1997-06-04,1999-10-15
+U127,"Ministry of Consumer Affairs, Food and Public Distribution",Consumer Affairs & Food,ministry,1999-10-15,
+U128,Ministry of Steel and Mines,Steel and Mines,ministry,1998-05-23,1999-10-15
+U129,Ministry of Commerce and Industry,Commerce and Industry,ministry,1999-10-15,
+U130,"Ministry of Culture, Youth Affairs and Sports","Culture, Youth Affairs and Sports",ministry,1999-10-15,2000-03-27
+U131,Ministry of Heavy Industries and Public Enterprises,Heavy Industries & PSEs,ministry,1999-10-15,2021-07-06
+U131,Ministry of Heavy Industries,Heavy Industries,ministry,2021-07-06,
+U132,Ministry of Mines and Minerals,Mines and Minerals,ministry,1999-10-15,2000-03-27
+U133,Ministry of Planning,Planning,ministry,1999-10-15,
+U134,Ministry of Statistics and Programme Implementation,Statistics,ministry,1999-10-15,
+U135,Ministry of Small Scale Industries and Agro and Rural Industries,Small Scale Industries and Agro and Rural Industries,ministry,1999-10-15,2001-09-06
+U136,Ministry of Steel,Steel,ministry,1999-10-15,
+U137,Ministry of Tribal Affairs,Tribal Affairs,ministry,1999-10-15,
+U138,Ministry of Urban Employment and Poverty Alleviation,Urban Poverty,ministry,1999-10-15,2000-03-27
+U139,Department of Disinvestment,Disinvestment,department,1999-12-10,2001-09-06
+U139,Ministry of Disinvestment,Disinvestment,ministry,2001-09-06,2004-07-27
+U140,Ministry of Coal,Coal,ministry,2000-03-27,2001-09-06
+U141,Ministry of Mines,Mines,ministry,2000-03-27,2001-09-06
+U142,Ministry of Tourism and Culture,Tourism and Culture,ministry,2000-03-27,2001-09-06
+U142,Ministry of Culture,Culture,ministry,2001-09-06,2001-12-21
+U142,Ministry of Tourism and Culture,Tourism and Culture,ministry,2001-12-21,2004-07-27
+U142,Ministry of Culture,Culture,ministry,2004-07-27,2006-02-16
+U142,Ministry of Tourism and Culture,Tourism and Culture,ministry,2006-02-16,2006-06-01
+U142,Ministry of Culture,Culture,ministry,2006-06-01,
+U143,Ministry of Youth Affairs and Sports,Youth Affairs and Sports,ministry,2000-03-27,2014-07-31
+U143,"Ministry of Skill Development, Entrepreneurship, Youth Affairs and Sports","Skills, Youth & Sports",ministry,2014-07-31,2014-12-08
+U144,Ministry of Shipping,Shipping,ministry,2000-11-17,2004-09-02
+U145,Ministry of Road Transport and Highways,Road Transport,ministry,2000-11-17,2004-09-02
+U146,Ministry of Agro and Rural Industries,Agro and Rural Industries,ministry,2001-09-06,2007-05-09
+U147,Ministry of Coal and Mines,Coal and Mines,ministry,2001-09-06,2003-01-30
+U148,Ministry of Food Processing Industries,Food Processing,ministry,2001-09-06,
+U149,Ministry of Small Scale Industries,Small Scale Industries,ministry,2001-09-06,2007-05-09
+U150,Ministry of Tourism,Tourism,ministry,2001-09-06,2001-12-21
+U151,Department of Development of North Eastern Region,North East,department,2001-09-06,2004-07-27
+U151,Ministry of Development of North Eastern Region,North East,ministry,2004-07-27,
+U152,Ministry of Communications and Information Technology,Communications & IT,ministry,2001-12-21,2016-07-16
+U153,Ministry of Coal,Coal,ministry,2003-01-30,2004-01-12
+U154,Ministry of Mines,Mines,ministry,2003-01-30,2004-01-12
+U155,Ministry of Coal and Mines,Coal and Mines,ministry,2004-01-12,2004-12-03
+U156,Ministry of Company Affairs,Company Affairs,ministry,2004-07-27,2007-05-09
+U156,Ministry of Corporate Affairs,Corporate Affairs,ministry,2007-05-09,
+U157,Ministry of Non Resident Indian Affairs,NRI Affairs,ministry,2004-07-27,2004-09-02
+U158,Ministry of Panchayati Raj,Panchayati Raj,ministry,2004-07-27,
+U159,Ministry of Tourism,Tourism,ministry,2004-07-27,2006-02-16
+U160,Ministry of Urban Employment and Poverty Alleviation,Urban Poverty,ministry,2004-07-27,2006-06-01
+U160,Ministry of Housing and Urban Poverty Alleviation,Housing & Urban Poverty,ministry,2006-06-01,2017-07-06
+U161,Ministry of Overseas Indian Affairs,Overseas Indian Affairs,ministry,2004-09-02,2016-02-12
+U162,"Ministry of Shipping, Road Transport and Highways",Shipping & Roads,ministry,2004-09-02,2009-06-04
+U163,Ministry of Coal,Coal,ministry,2004-12-03,
+U164,Ministry of Mines,Mines,ministry,2004-12-03,
+U165,Ministry of Minority Affairs,Minority Affairs,ministry,2006-02-16,
+U166,Ministry of Women and Child Development,Women & Child,ministry,2006-02-16,
+U167,Ministry of Tourism,Tourism,ministry,2006-06-01,
+U168,"Ministry of Micro, Small and Medium Enterprises",MSME,ministry,2007-05-09,
+U169,Ministry of Road Transport and Highways,Road Transport,ministry,2009-06-04,
+U170,Ministry of Shipping,Shipping,ministry,2009-06-04,2020-11-09
+U170,"Ministry of Ports, Shipping and Waterways",Ports & Shipping,ministry,2020-11-09,
+U171,Ministry of Drinking Water and Sanitation,Drinking Water and Sanitation,ministry,2011-07-13,2019-06-14
+U172,"Ministry of Ayurveda, Yoga and Naturopathy, Unani, Siddha and Homoeopathy (AYUSH)",AYUSH,ministry,2014-12-08,2021-04-13
+U172,Ministry of Ayush,Ayush,ministry,2021-04-13,
+U173,Ministry of Skill Development and Entrepreneurship,Skill Development,ministry,2014-12-08,
+U174,Ministry of Youth Affairs and Sports,Youth Affairs and Sports,ministry,2014-12-08,
+U175,NITI Aayog (National Institution for Transforming India),NITI Aayog,office,2015-03-21,
+U176,Ministry of Communications,Communications,ministry,2016-07-16,
+U177,Ministry of Electronics and Information Technology,Electronics & IT,ministry,2016-07-16,
+U178,"Ministry of Fisheries, Animal Husbandry and Dairying",Fisheries & Dairying,ministry,2019-06-14,
+U179,National Security Council Secretariat,NSC Secretariat,office,2019-08-06,
+U181,Ministry of Cooperation,Cooperation,ministry,2021-07-06,
+P01,Ministry of States,States,ministry,1947-08-15,1957-04-16
+P02,Ministry of Scientific Research,Scientific Research,ministry,1947-08-15,1952-05-13
+P02,Ministry of Natural Resources and Scientific Research,Natural Resources & Scientific Research,ministry,1952-05-13,1957-04-16
+P03,Ministry of Communications,Communications,ministry,1947-08-15,1957-04-16
+P04,Ministry of Commerce,Commerce,ministry,1947-08-15,1952-05-13
+P05,Ministry of Industry and Supply,Industry & Supply,ministry,1947-08-15,1952-05-13
+P06,"Ministry of Works, Mines and Power","Works, Mines & Power",ministry,1947-08-15,1952-05-13

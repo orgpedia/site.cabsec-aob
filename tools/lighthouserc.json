@@ -1,0 +1,17 @@
+{
+ "ci": {
+  "collect": {
+   "staticDistDir": ".",
+   "numberOfRuns": 1,
+   "url": [
+    "http://localhost/index.html",
+    "http://localhost/amendment/106/index.html",
+    "http://localhost/rules/106/index.html",
+    "http://localhost/ministry/education/index.html"
+   ]
+  },
+  "assert": {
+   "assertions": {}
+  }
+ }
+}

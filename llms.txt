@@ -1,0 +1,17 @@
+# Evolution of Ministries (orgpedia)
+
+> How the ministries of the Government of India divided, fused and were abolished from 15 August 1947 to 22 July 2026: every change to the Government of India (Allocation of Business) Rules, 1961 and its 386 amendments, read from the gazettes published by the Cabinet Secretariat (cabsec.gov.in). A ministry's size is its number of subjects in the Second Schedule. Data under CC BY 4.0.
+
+## Pages
+- [The chart](https://ministry-evolution.orgpedia.in/): every ministry as a cell, played from 1947, or by Prime Minister's term
+- [The ministries and their histories](https://ministry-evolution.orgpedia.in/ministry/): one page per ministry, department or office, with its names, its line, every change and its subjects
+- Each amendment: https://ministry-evolution.orgpedia.in/amendment/<n>/ (n from 1 to 386): the order's pages, the changes read from it, and how it was read
+- The Rules after each amendment: https://ministry-evolution.orgpedia.in/rules/<n>/ (n from 0, the Rules of 1961, to 386); inferred, not official
+
+## Data
+- [Download page, how to cite](https://ministry-evolution.orgpedia.in/data/)
+- [ministries.csv](https://ministry-evolution.orgpedia.in/data/ministries.csv), [names.csv](https://ministry-evolution.orgpedia.in/data/names.csv), [sizes.csv](https://ministry-evolution.orgpedia.in/data/sizes.csv), [changes.csv](https://ministry-evolution.orgpedia.in/data/changes.csv), [timeline.json](https://ministry-evolution.orgpedia.in/timeline.json)
+
+## Notes
+- Before 1961 the ministries come from the cabinet lists; their sizes are approximate. Before 2004 the readings of the scanned gazettes have known gaps.
+- Source: https://cabsec.gov.in/documents/rules-of-business

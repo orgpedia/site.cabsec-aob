@@ -1,0 +1,180 @@
+id,name,kind,sector,from,to,line,page
+U001,Ministry of Commerce & Industry,ministry,econ,1952-05-13,1963-07-19,P05 > U001,https://ministry-evolution.orgpedia.in/ministry/commerce-and-industry-1952-1963/
+U002,Ministry of Community Development and Co-operation,ministry,land,1957-04-16,1966-01-25,U002,https://ministry-evolution.orgpedia.in/ministry/community-development-and-co-operation/
+U003,Ministry of Defence,ministry,secur,1947-08-15,,U003,https://ministry-evolution.orgpedia.in/ministry/defence/
+U004,Ministry of Education and Youth Services,ministry,social,1947-08-15,1971-05-03,U004,https://ministry-evolution.orgpedia.in/ministry/education-and-youth-services/
+U005,Ministry of External Affairs,ministry,secur,1947-08-15,,U005,https://ministry-evolution.orgpedia.in/ministry/external-affairs/
+U006,Ministry of Finance,ministry,econ,1947-08-15,,U006,https://ministry-evolution.orgpedia.in/ministry/finance/
+U007,Ministry of Agriculture and Farmers Welfare,ministry,land,1947-08-15,,U011 > U007,https://ministry-evolution.orgpedia.in/ministry/agriculture-and-farmers-welfare/
+U008,"Ministry of Health and Family Planning, and Works Housing & Urban Development",ministry,social,1947-08-15,1971-05-03,U008,https://ministry-evolution.orgpedia.in/ministry/health-and-family-planning-and-works-housing-and-urban-development/
+U009,Ministry of Home Affairs,ministry,secur,1947-08-15,,U009,https://ministry-evolution.orgpedia.in/ministry/home-affairs/
+U010,Ministry of Information & Broadcasting,ministry,social,1947-08-15,,U010,https://ministry-evolution.orgpedia.in/ministry/information-and-broadcasting/
+U011,Ministry of Irrigation & Power,ministry,infra,1957-04-16,1974-10-11,U011,https://ministry-evolution.orgpedia.in/ministry/irrigation-and-power-1957-1974/
+U012,Ministry of Labour & Employment,ministry,social,1947-08-15,1966-01-25,U012,https://ministry-evolution.orgpedia.in/ministry/labour-and-employment-1947-1966/
+U013,Ministry of Law and Justice,ministry,gov,1947-08-15,,U013,https://ministry-evolution.orgpedia.in/ministry/law-and-justice/
+U014,Ministry of Railways,ministry,infra,1957-04-16,1985-09-25,U014,https://ministry-evolution.orgpedia.in/ministry/railways-1957-1985/
+U015,Ministry of Rehabilitation,ministry,social,1950-05-06,1962-04-09,U015,https://ministry-evolution.orgpedia.in/ministry/rehabilitation-1950-1962/
+U016,Ministry of Scientific Research & Cultural Affairs,ministry,sci,1961-01-14,1963-11-21,U016,https://ministry-evolution.orgpedia.in/ministry/scientific-research-and-cultural-affairs/
+U017,"Ministry of Steel, Mines & Fuel",ministry,infra,1952-05-13,1962-04-09,P06 > U017,https://ministry-evolution.orgpedia.in/ministry/steel-mines-and-fuel/
+U018,Ministry of Transport,ministry,infra,1947-08-15,1966-01-25,U018,https://ministry-evolution.orgpedia.in/ministry/transport-1947-1966/
+U019,"Ministry of Works, Housing and Rehabilitation",ministry,infra,1952-05-13,1964-04-15,P06 > U019,https://ministry-evolution.orgpedia.in/ministry/works-housing-and-rehabilitation/
+U020,Department of Atomic Energy,department,sci,1957-04-16,,U020,https://ministry-evolution.orgpedia.in/ministry/department-of-atomic-energy/
+U021,Ministry of Parliamentary Affairs and Tourism,ministry,gov,1950-05-06,1986-05-12,U021,https://ministry-evolution.orgpedia.in/ministry/parliamentary-affairs-and-tourism/
+U022,Cabinet Secretariat,office,gov,1947-08-15,,U022,https://ministry-evolution.orgpedia.in/ministry/cabinet-secretariat/
+U023,President's Secretariat,office,gov,1947-08-15,,U023,https://ministry-evolution.orgpedia.in/ministry/president-s-secretariat/
+U024,Prime Minister's Secretariat,office,gov,1947-08-15,1979-08-18,U024,https://ministry-evolution.orgpedia.in/ministry/prime-minister-s-secretariat/
+U025,Ministry of Planning and Programme Implementation,ministry,gov,1952-05-13,1999-10-15,P06 > U025,https://ministry-evolution.orgpedia.in/ministry/planning-and-programme-implementation/
+U026,Ministry of Mines & Fuel,ministry,infra,1962-04-09,1963-11-21,P06 > U017 > U026,https://ministry-evolution.orgpedia.in/ministry/mines-and-fuel/
+U027,Ministry of Steel & Heavy Industries,ministry,econ,1962-04-09,1963-11-21,P06 > U017 > U027,https://ministry-evolution.orgpedia.in/ministry/steel-and-heavy-industries/
+U028,Department of Supply,department,secur,1962-11-14,1964-06-14,U028,https://ministry-evolution.orgpedia.in/ministry/department-of-supply-1962-1964/
+U029,Ministry of Industry,ministry,econ,1963-07-19,1999-10-15,P05 > U001 > U029,https://ministry-evolution.orgpedia.in/ministry/industry/
+U030,Ministry of Foreign Trade,ministry,econ,1963-07-19,1973-03-31,P05 > U001 > U030,https://ministry-evolution.orgpedia.in/ministry/foreign-trade/
+U031,Department of Technical Development,department,econ,1963-09-01,1964-06-14,U031,https://ministry-evolution.orgpedia.in/ministry/department-of-technical-development/
+U032,Ministry of Communications,ministry,infra,1963-09-01,2001-12-21,U032,https://ministry-evolution.orgpedia.in/ministry/communications-1963-2001/
+U033,Ministry of Petroleum & Chemicals,ministry,infra,1963-11-21,1969-02-18,U033,https://ministry-evolution.orgpedia.in/ministry/petroleum-and-chemicals-1963-1969/
+U034,Ministry of Steel and Mines,ministry,infra,1963-11-21,1966-01-25,U034,https://ministry-evolution.orgpedia.in/ministry/steel-and-mines-1963-1966/
+U035,Ministry of Rehabilitation,ministry,social,1964-04-15,1966-01-25,P06 > U019 > U035,https://ministry-evolution.orgpedia.in/ministry/rehabilitation-1964-1966/
+U036,Department of Supply,department,infra,1964-04-15,1973-11-10,P06 > U019 > U036,https://ministry-evolution.orgpedia.in/ministry/department-of-supply-1964-1973/
+U037,Ministry of Civil Aviation,ministry,infra,1964-06-14,1966-01-25,U037,https://ministry-evolution.orgpedia.in/ministry/civil-aviation-1964-1966/
+U038,Department of Social Welfare,department,social,1964-06-14,1985-09-25,U038,https://ministry-evolution.orgpedia.in/ministry/department-of-social-welfare/
+U039,Ministry of Iron and Steel,ministry,econ,1966-01-25,1967-03-14,U034 > U039,https://ministry-evolution.orgpedia.in/ministry/iron-and-steel/
+U040,Ministry of Labour and Rehabilitation,ministry,social,1966-01-25,1973-11-10,U012 > U040,https://ministry-evolution.orgpedia.in/ministry/labour-and-rehabilitation/
+U041,Ministry of Mines and Metals,ministry,infra,1966-01-25,1967-03-14,U034 > U041,https://ministry-evolution.orgpedia.in/ministry/mines-and-metals/
+U042,"Ministry of Supply, Technical Development & Materials Planning",ministry,econ,1966-01-25,1967-03-14,U042,https://ministry-evolution.orgpedia.in/ministry/supply-technical-development-and-materials-planning/
+U043,Ministry of Transport and Aviation,ministry,infra,1966-01-25,1967-03-14,U018 > U043,https://ministry-evolution.orgpedia.in/ministry/transport-and-aviation/
+U045,"Ministry of Steel, Mines & Metals",ministry,infra,1967-03-14,1969-02-18,U034 > U041 > U045,https://ministry-evolution.orgpedia.in/ministry/steel-mines-and-metals/
+U046,Ministry of Tourism and Civil Aviation,ministry,infra,1967-03-14,1985-09-25,U037 > U043 > U046,https://ministry-evolution.orgpedia.in/ministry/tourism-and-civil-aviation/
+U047,Ministry of Shipping and Transport,ministry,infra,1967-03-14,1985-09-25,U018 > U043 > U047,https://ministry-evolution.orgpedia.in/ministry/shipping-and-transport/
+U048,Ministry of Petroleum and Chemicals and Mines & Metals,ministry,infra,1969-02-18,1971-05-03,U033 > U048,https://ministry-evolution.orgpedia.in/ministry/petroleum-and-chemicals-and-mines-and-metals/
+U049,Ministry of Steel and Heavy Engineering,ministry,econ,1969-02-18,1971-05-03,U034 > U039 > U045 > U049,https://ministry-evolution.orgpedia.in/ministry/steel-and-heavy-engineering/
+U050,Department of Company Affairs,department,econ,1970-08-01,1973-02-07,U050,https://ministry-evolution.orgpedia.in/ministry/department-of-company-affairs/
+U051,Ministry of Education and Social Welfare,ministry,social,1971-05-03,1979-09-17,U004 > U051,https://ministry-evolution.orgpedia.in/ministry/education-and-social-welfare/
+U052,Ministry of Health and Family Welfare,ministry,social,1971-05-03,,U008 > U052,https://ministry-evolution.orgpedia.in/ministry/health-and-family-welfare/
+U053,Ministry of Petroleum and Chemicals,ministry,infra,1971-05-03,1976-03-18,U033 > U048 > U053,https://ministry-evolution.orgpedia.in/ministry/petroleum-and-chemicals-1971-1976/
+U054,Ministry of Steel and Mines,ministry,infra,1971-05-03,1985-01-04,U034 > U041 > U045 > U048 > U054,https://ministry-evolution.orgpedia.in/ministry/steel-and-mines-1971-1985/
+U055,Ministry of Housing and Urban Affairs,ministry,infra,1971-05-03,,U008 > U055,https://ministry-evolution.orgpedia.in/ministry/housing-and-urban-affairs/
+U056,Department of Culture,department,social,1971-05-03,1979-09-17,U004 > U056,https://ministry-evolution.orgpedia.in/ministry/department-of-culture/
+U057,Department of Science and Technology,department,sci,1971-05-03,1975-02-14,U004 > U057,https://ministry-evolution.orgpedia.in/ministry/department-of-science-and-technology/
+U058,Ministry of Information Technology,ministry,infra,1971-06-17,2001-12-21,U058,https://ministry-evolution.orgpedia.in/ministry/information-technology/
+U059,Planning Commission,office,gov,1971-06-17,2015-03-21,U059,https://ministry-evolution.orgpedia.in/ministry/planning-commission/
+U060,Department of Space,department,sci,1972-07-18,,U060,https://ministry-evolution.orgpedia.in/ministry/department-of-space/
+U061,Ministry of Commerce,ministry,econ,1973-02-07,1978-02-09,U061,https://ministry-evolution.orgpedia.in/ministry/commerce-1973-1978/
+U062,Ministry of Heavy Industry,ministry,econ,1973-02-07,1974-10-11,U062,https://ministry-evolution.orgpedia.in/ministry/heavy-industry/
+U063,Ministry of Labour and Employment,ministry,social,1973-11-10,,U012 > U040 > U063,https://ministry-evolution.orgpedia.in/ministry/labour-and-employment/
+U064,Department of Supply,department,social,1973-11-10,1985-01-04,P06 > U019 > U035 > U040 > U064,https://ministry-evolution.orgpedia.in/ministry/department-of-supply-1973-1985/
+U065,Ministry of Energy,ministry,infra,1974-10-11,1985-01-04,U011 > U065,https://ministry-evolution.orgpedia.in/ministry/energy-1974-1985/
+U066,Department of Revenue and Banking,department,econ,1976-03-12,1985-09-25,U066,https://ministry-evolution.orgpedia.in/ministry/department-of-revenue-and-banking/
+U067,Ministry of Chemicals and Fertilisers,ministry,econ,1976-03-18,1978-02-09,U033 > U048 > U053 > U067,https://ministry-evolution.orgpedia.in/ministry/chemicals-and-fertilisers/
+U068,Ministry of Petroleum,ministry,infra,1976-03-18,1978-02-09,U033 > U048 > U053 > U068,https://ministry-evolution.orgpedia.in/ministry/petroleum/
+U069,Ministry of Civil Supplies and Cooperation,ministry,econ,1976-08-23,1978-02-09,U069,https://ministry-evolution.orgpedia.in/ministry/civil-supplies-and-cooperation/
+U070,Ministry of Science and Technology,ministry,sci,1977-11-26,,U070,https://ministry-evolution.orgpedia.in/ministry/science-and-technology/
+U071,Ministry of Commerce and Civil Supplies,ministry,econ,1978-02-09,1980-07-22,U069 > U071,https://ministry-evolution.orgpedia.in/ministry/commerce-and-civil-supplies/
+U072,"Ministry of Petroleum, Chemicals and Fertilizers",ministry,infra,1978-02-09,1982-09-06,U033 > U048 > U053 > U067 > U072,https://ministry-evolution.orgpedia.in/ministry/petroleum-chemicals-and-fertilizers/
+U074,Ministry of Rural Development,ministry,land,1979-08-18,1985-01-04,U074,https://ministry-evolution.orgpedia.in/ministry/rural-development-1979-1985/
+U075,Prime Minister's Office,office,gov,1979-08-18,,U075,https://ministry-evolution.orgpedia.in/ministry/prime-minister-s-office/
+U076,Ministry of Education and Culture,ministry,social,1979-09-17,1985-01-04,U004 > U051 > U076,https://ministry-evolution.orgpedia.in/ministry/education-and-culture/
+U077,Ministry of Social and Women's Welfare,ministry,social,1979-09-17,1985-09-25,U004 > U051 > U077,https://ministry-evolution.orgpedia.in/ministry/social-and-women-s-welfare/
+U078,Ministry of Food and Civil Supplies,ministry,econ,1980-07-22,1991-07-05,U069 > U071 > U078,https://ministry-evolution.orgpedia.in/ministry/food-and-civil-supplies/
+U079,Ministry of Commerce and Supply,ministry,econ,1980-07-22,1985-03-30,U061 > U071 > U079,https://ministry-evolution.orgpedia.in/ministry/commerce-and-supply/
+U080,Ministry of Irrigation,ministry,land,1980-07-22,1985-01-04,U080,https://ministry-evolution.orgpedia.in/ministry/irrigation/
+U082,"Ministry of Environment, Forest and Climate Change",ministry,land,1980-11-01,,U082,https://ministry-evolution.orgpedia.in/ministry/environment-forest-and-climate-change/
+U083,Ministry of Earth Sciences,ministry,sci,1982-02-12,,U083,https://ministry-evolution.orgpedia.in/ministry/earth-sciences/
+U084,Ministry of Chemicals and Fertilizers,ministry,econ,1982-09-06,1985-09-25,U033 > U048 > U053 > U067 > U072 > U084,https://ministry-evolution.orgpedia.in/ministry/chemicals-and-fertilizers-1982-1985/
+U085,Ministry of Tourism,ministry,social,1982-09-06,1985-09-25,U085,https://ministry-evolution.orgpedia.in/ministry/tourism-1982-1985/
+U086,Department of Youth Affairs and Sports,department,social,1982-09-06,1985-09-25,U086,https://ministry-evolution.orgpedia.in/ministry/department-of-youth-affairs-and-sports/
+U089,Ministry of Education,ministry,social,1985-01-04,1985-09-25,U004 > U051 > U076 > U089,https://ministry-evolution.orgpedia.in/ministry/education-1985-1985/
+U090,Ministry of Irrigation and Power,ministry,infra,1985-01-04,1985-09-25,U011 > U065 > U090,https://ministry-evolution.orgpedia.in/ministry/irrigation-and-power-1985-1985/
+U091,Ministry of Petroleum and Chemicals,ministry,infra,1985-01-04,1991-07-05,U011 > U065 > U091,https://ministry-evolution.orgpedia.in/ministry/petroleum-and-chemicals-1985-1991/
+U092,"Ministry of Steel, Mines and Coal",ministry,infra,1985-01-04,1985-09-25,U034 > U041 > U045 > U048 > U054 > U092,https://ministry-evolution.orgpedia.in/ministry/steel-mines-and-coal/
+U093,Ministry of Cultural Affairs,ministry,social,1985-01-04,1985-09-25,U004 > U056 > U076 > U093,https://ministry-evolution.orgpedia.in/ministry/cultural-affairs/
+U094,"Ministry of Personnel, Public Grievances and Pensions",ministry,gov,1985-01-04,,U094,https://ministry-evolution.orgpedia.in/ministry/personnel-public-grievances-and-pensions/
+U095,Ministry of Commerce,ministry,econ,1985-03-30,1999-10-15,U061 > U071 > U079 > U095,https://ministry-evolution.orgpedia.in/ministry/commerce-1985-1999/
+U096,Ministry of Supply and Textiles,ministry,econ,1985-03-30,1985-09-25,U069 > U071 > U079 > U096,https://ministry-evolution.orgpedia.in/ministry/supply-and-textiles/
+U097,Ministry of Energy,ministry,infra,1985-09-25,1991-07-05,U011 > U065 > U090 > U097,https://ministry-evolution.orgpedia.in/ministry/energy-1985-1991/
+U098,Ministry of Education,ministry,social,1985-09-25,,U004 > U051 > U076 > U089 > U098,https://ministry-evolution.orgpedia.in/ministry/education/
+U100,Ministry of Programme Implementation,ministry,gov,1985-09-25,1991-07-05,U100,https://ministry-evolution.orgpedia.in/ministry/programme-implementation/
+U101,Ministry of Steel and Mines,ministry,infra,1985-09-25,1991-07-05,U034 > U041 > U045 > U048 > U054 > U092 > U101,https://ministry-evolution.orgpedia.in/ministry/steel-and-mines-1985-1991/
+U102,Ministry of Transport,ministry,infra,1985-09-25,1986-10-29,U018 > U043 > U047 > U102,https://ministry-evolution.orgpedia.in/ministry/transport-1985-1986/
+U103,Ministry of Jal Shakti,ministry,land,1985-09-25,,U011 > U065 > U090 > U103,https://ministry-evolution.orgpedia.in/ministry/jal-shakti/
+U104,Ministry of Social Justice and Empowerment,ministry,social,1985-09-25,,U004 > U051 > U077 > U104,https://ministry-evolution.orgpedia.in/ministry/social-justice-and-empowerment/
+U105,Ministry of Textiles,ministry,econ,1985-11-15,,U105,https://ministry-evolution.orgpedia.in/ministry/textiles/
+U106,Ministry of Parliamentary Affairs,ministry,gov,1986-05-12,,U021 > U106,https://ministry-evolution.orgpedia.in/ministry/parliamentary-affairs/
+U107,Ministry of Tourism,ministry,social,1986-05-12,1988-10-05,U021 > U107,https://ministry-evolution.orgpedia.in/ministry/tourism-1986-1988/
+U108,Ministry of Civil Aviation and Tourism,ministry,infra,1986-10-29,1989-12-26,U037 > U043 > U046 > U102 > U108,https://ministry-evolution.orgpedia.in/ministry/civil-aviation-and-tourism/
+U109,Ministry of Railways,ministry,infra,1986-10-29,,U014 > U109,https://ministry-evolution.orgpedia.in/ministry/railways/
+U110,Ministry of Surface Transport,ministry,infra,1986-10-29,2004-01-06,U018 > U043 > U047 > U102 > U110,https://ministry-evolution.orgpedia.in/ministry/surface-transport/
+U111,Ministry of Food Processing Industries,ministry,econ,1988-07-05,1999-10-15,U111,https://ministry-evolution.orgpedia.in/ministry/food-processing-industries-1988-1999/
+U113,Ministry of Civil Aviation,ministry,infra,1989-12-26,,U037 > U043 > U046 > U102 > U108 > U113,https://ministry-evolution.orgpedia.in/ministry/civil-aviation/
+U114,Ministry of Tourism,ministry,social,1989-12-26,2000-03-27,U018 > U043 > U046 > U102 > U108 > U114,https://ministry-evolution.orgpedia.in/ministry/tourism-1989-2000/
+U115,Ministry of Chemicals & Fertilizers,ministry,infra,1991-07-05,,U011 > U065 > U091 > U115,https://ministry-evolution.orgpedia.in/ministry/chemicals-and-fertilizers/
+U116,"Ministry of Civil Supplies, Consumer Affairs and Public Distribution",ministry,econ,1991-07-05,1997-06-04,U069 > U071 > U078 > U116,https://ministry-evolution.orgpedia.in/ministry/civil-supplies-consumer-affairs-and-public-distribution/
+U117,Ministry of Coal,ministry,infra,1991-07-05,1999-10-15,U011 > U065 > U090 > U097 > U117,https://ministry-evolution.orgpedia.in/ministry/coal-1991-1999/
+U118,Ministry of Food,ministry,econ,1991-07-05,1997-06-04,U069 > U071 > U078 > U118,https://ministry-evolution.orgpedia.in/ministry/food/
+U119,Ministry of Mines,ministry,infra,1991-07-05,1998-05-23,U034 > U041 > U045 > U048 > U054 > U092 > U101 > U119,https://ministry-evolution.orgpedia.in/ministry/mines-1991-1998/
+U120,Ministry of Petroleum and Natural Gas,ministry,infra,1991-07-05,,U011 > U065 > U091 > U120,https://ministry-evolution.orgpedia.in/ministry/petroleum-and-natural-gas/
+U121,Ministry of Power and Non-Conventional Energy Sources,ministry,infra,1991-07-05,1992-07-02,U011 > U065 > U090 > U097 > U121,https://ministry-evolution.orgpedia.in/ministry/power-and-non-conventional-energy-sources/
+U122,Ministry of Rural Development,ministry,land,1991-07-05,,U122,https://ministry-evolution.orgpedia.in/ministry/rural-development/
+U123,Ministry of Steel,ministry,econ,1991-07-05,1998-05-23,U034 > U039 > U045 > U049 > U054 > U092 > U101 > U123,https://ministry-evolution.orgpedia.in/ministry/steel-1991-1998/
+U124,Ministry of New and Renewable Energy,ministry,infra,1992-07-02,,U011 > U065 > U090 > U097 > U121 > U124,https://ministry-evolution.orgpedia.in/ministry/new-and-renewable-energy/
+U125,Ministry of Power,ministry,infra,1992-07-02,,U011 > U065 > U090 > U097 > U121 > U125,https://ministry-evolution.orgpedia.in/ministry/power/
+U126,Department of Jammu and Kashmir Affairs,department,secur,1994-11-01,1998-05-27,U126,https://ministry-evolution.orgpedia.in/ministry/department-of-jammu-and-kashmir-affairs/
+U127,"Ministry of Consumer Affairs, Food and Public Distribution",ministry,econ,1997-06-04,,U069 > U071 > U078 > U116 > U127,https://ministry-evolution.orgpedia.in/ministry/consumer-affairs-food-and-public-distribution/
+U128,Ministry of Steel and Mines,ministry,infra,1998-05-23,1999-10-15,U034 > U041 > U045 > U048 > U054 > U092 > U101 > U123 > U128,https://ministry-evolution.orgpedia.in/ministry/steel-and-mines-1998-1999/
+U129,Ministry of Commerce and Industry,ministry,econ,1999-10-15,,P05 > U001 > U029 > U129,https://ministry-evolution.orgpedia.in/ministry/commerce-and-industry/
+U130,"Ministry of Culture, Youth Affairs and Sports",ministry,social,1999-10-15,2000-03-27,U130,https://ministry-evolution.orgpedia.in/ministry/culture-youth-affairs-and-sports/
+U131,Ministry of Heavy Industries,ministry,econ,1999-10-15,,P05 > U001 > U029 > U131,https://ministry-evolution.orgpedia.in/ministry/heavy-industries/
+U132,Ministry of Mines and Minerals,ministry,infra,1999-10-15,2000-03-27,U034 > U041 > U045 > U048 > U054 > U092 > U101 > U119 > U128 > U132,https://ministry-evolution.orgpedia.in/ministry/mines-and-minerals/
+U133,Ministry of Planning,ministry,gov,1999-10-15,,P06 > U025 > U133,https://ministry-evolution.orgpedia.in/ministry/planning/
+U134,Ministry of Statistics and Programme Implementation,ministry,econ,1999-10-15,,P06 > U025 > U134,https://ministry-evolution.orgpedia.in/ministry/statistics-and-programme-implementation/
+U135,Ministry of Small Scale Industries and Agro and Rural Industries,ministry,econ,1999-10-15,2001-09-06,P05 > U001 > U029 > U135,https://ministry-evolution.orgpedia.in/ministry/small-scale-industries-and-agro-and-rural-industries/
+U136,Ministry of Steel,ministry,econ,1999-10-15,,U034 > U039 > U045 > U049 > U054 > U092 > U101 > U123 > U128 > U136,https://ministry-evolution.orgpedia.in/ministry/steel/
+U137,Ministry of Tribal Affairs,ministry,social,1999-10-15,,U137,https://ministry-evolution.orgpedia.in/ministry/tribal-affairs/
+U138,Ministry of Urban Employment and Poverty Alleviation,ministry,infra,1999-10-15,2000-03-27,U138,https://ministry-evolution.orgpedia.in/ministry/urban-employment-and-poverty-alleviation/
+U139,Ministry of Disinvestment,ministry,econ,1999-12-10,2004-07-27,U139,https://ministry-evolution.orgpedia.in/ministry/disinvestment/
+U140,Ministry of Coal,ministry,infra,2000-03-27,2001-09-06,U011 > U065 > U090 > U097 > U117 > U132 > U140,https://ministry-evolution.orgpedia.in/ministry/coal-2000-2001/
+U141,Ministry of Mines,ministry,infra,2000-03-27,2001-09-06,U034 > U041 > U045 > U048 > U054 > U092 > U101 > U119 > U128 > U132 > U141,https://ministry-evolution.orgpedia.in/ministry/mines-2000-2001/
+U142,Ministry of Culture,ministry,social,2000-03-27,,U130 > U142,https://ministry-evolution.orgpedia.in/ministry/culture/
+U143,"Ministry of Skill Development, Entrepreneurship, Youth Affairs and Sports",ministry,social,2000-03-27,2014-12-08,U130 > U143,https://ministry-evolution.orgpedia.in/ministry/skill-development-entrepreneurship-youth-affairs-and-sports/
+U144,Ministry of Shipping,ministry,infra,2000-11-17,2004-09-02,U144,https://ministry-evolution.orgpedia.in/ministry/shipping/
+U145,Ministry of Road Transport and Highways,ministry,infra,2000-11-17,2004-09-02,U145,https://ministry-evolution.orgpedia.in/ministry/road-transport-and-highways-2000-2004/
+U146,Ministry of Agro and Rural Industries,ministry,econ,2001-09-06,2007-05-09,P05 > U001 > U029 > U135 > U146,https://ministry-evolution.orgpedia.in/ministry/agro-and-rural-industries/
+U147,Ministry of Coal and Mines,ministry,infra,2001-09-06,2003-01-30,U011 > U065 > U090 > U097 > U117 > U132 > U140 > U147,https://ministry-evolution.orgpedia.in/ministry/coal-and-mines-2001-2003/
+U148,Ministry of Food Processing Industries,ministry,econ,2001-09-06,,U148,https://ministry-evolution.orgpedia.in/ministry/food-processing-industries/
+U149,Ministry of Small Scale Industries,ministry,econ,2001-09-06,2007-05-09,P05 > U001 > U029 > U135 > U149,https://ministry-evolution.orgpedia.in/ministry/small-scale-industries/
+U150,Ministry of Tourism,ministry,social,2001-09-06,2001-12-21,U150,https://ministry-evolution.orgpedia.in/ministry/tourism-2001-2001/
+U151,Ministry of Development of North Eastern Region,ministry,land,2001-09-06,,U151,https://ministry-evolution.orgpedia.in/ministry/development-of-north-eastern-region/
+U152,Ministry of Communications and Information Technology,ministry,infra,2001-12-21,2016-07-16,U058 > U152,https://ministry-evolution.orgpedia.in/ministry/communications-and-information-technology/
+U153,Ministry of Coal,ministry,infra,2003-01-30,2004-01-12,U011 > U065 > U090 > U097 > U117 > U132 > U140 > U147 > U153,https://ministry-evolution.orgpedia.in/ministry/coal-2003-2004/
+U154,Ministry of Mines,ministry,infra,2003-01-30,2004-01-12,U034 > U041 > U045 > U048 > U054 > U092 > U101 > U119 > U128 > U132 > U141 > U147 > U154,https://ministry-evolution.orgpedia.in/ministry/mines-2003-2004/
+U155,Ministry of Coal and Mines,ministry,infra,2004-01-12,2004-12-03,U011 > U065 > U090 > U097 > U117 > U132 > U140 > U147 > U153 > U155,https://ministry-evolution.orgpedia.in/ministry/coal-and-mines-2004-2004/
+U156,Ministry of Corporate Affairs,ministry,econ,2004-07-27,,U156,https://ministry-evolution.orgpedia.in/ministry/corporate-affairs/
+U157,Ministry of Non Resident Indian Affairs,ministry,secur,2004-07-27,2004-09-02,U157,https://ministry-evolution.orgpedia.in/ministry/non-resident-indian-affairs/
+U158,Ministry of Panchayati Raj,ministry,land,2004-07-27,,U158,https://ministry-evolution.orgpedia.in/ministry/panchayati-raj/
+U159,Ministry of Tourism,ministry,social,2004-07-27,2006-02-16,U159,https://ministry-evolution.orgpedia.in/ministry/tourism-2004-2006/
+U160,Ministry of Housing and Urban Poverty Alleviation,ministry,infra,2004-07-27,2017-07-06,U160,https://ministry-evolution.orgpedia.in/ministry/housing-and-urban-poverty-alleviation/
+U161,Ministry of Overseas Indian Affairs,ministry,secur,2004-09-02,2016-02-12,U161,https://ministry-evolution.orgpedia.in/ministry/overseas-indian-affairs/
+U162,"Ministry of Shipping, Road Transport and Highways",ministry,infra,2004-09-02,2009-06-04,U145 > U162,https://ministry-evolution.orgpedia.in/ministry/shipping-road-transport-and-highways/
+U163,Ministry of Coal,ministry,infra,2004-12-03,,U011 > U065 > U090 > U097 > U117 > U132 > U140 > U147 > U153 > U155 > U163,https://ministry-evolution.orgpedia.in/ministry/coal/
+U164,Ministry of Mines,ministry,infra,2004-12-03,,U034 > U041 > U045 > U048 > U054 > U092 > U101 > U119 > U128 > U132 > U141 > U147 > U154 > U155 > U164,https://ministry-evolution.orgpedia.in/ministry/mines/
+U165,Ministry of Minority Affairs,ministry,social,2006-02-16,,U165,https://ministry-evolution.orgpedia.in/ministry/minority-affairs/
+U166,Ministry of Women and Child Development,ministry,social,2006-02-16,,U166,https://ministry-evolution.orgpedia.in/ministry/women-and-child-development/
+U167,Ministry of Tourism,ministry,social,2006-06-01,,U167,https://ministry-evolution.orgpedia.in/ministry/tourism/
+U168,"Ministry of Micro, Small and Medium Enterprises",ministry,econ,2007-05-09,,U168,https://ministry-evolution.orgpedia.in/ministry/micro-small-and-medium-enterprises/
+U169,Ministry of Road Transport and Highways,ministry,infra,2009-06-04,,U145 > U162 > U169,https://ministry-evolution.orgpedia.in/ministry/road-transport-and-highways/
+U170,"Ministry of Ports, Shipping and Waterways",ministry,infra,2009-06-04,,U144 > U162 > U170,https://ministry-evolution.orgpedia.in/ministry/ports-shipping-and-waterways/
+U171,Ministry of Drinking Water and Sanitation,ministry,land,2011-07-13,2019-06-14,U171,https://ministry-evolution.orgpedia.in/ministry/drinking-water-and-sanitation/
+U172,Ministry of Ayush,ministry,social,2014-12-08,,U172,https://ministry-evolution.orgpedia.in/ministry/ayush/
+U173,Ministry of Skill Development and Entrepreneurship,ministry,social,2014-12-08,,U130 > U143 > U173,https://ministry-evolution.orgpedia.in/ministry/skill-development-and-entrepreneurship/
+U174,Ministry of Youth Affairs and Sports,ministry,social,2014-12-08,,U130 > U143 > U174,https://ministry-evolution.orgpedia.in/ministry/youth-affairs-and-sports/
+U175,NITI Aayog (National Institution for Transforming India),office,gov,2015-03-21,,U175,https://ministry-evolution.orgpedia.in/ministry/niti-aayog-national-institution-for-transforming-india/
+U176,Ministry of Communications,ministry,infra,2016-07-16,,U032 > U152 > U176,https://ministry-evolution.orgpedia.in/ministry/communications/
+U177,Ministry of Electronics and Information Technology,ministry,infra,2016-07-16,,U058 > U152 > U177,https://ministry-evolution.orgpedia.in/ministry/electronics-and-information-technology/
+U178,"Ministry of Fisheries, Animal Husbandry and Dairying",ministry,land,2019-06-14,,U178,https://ministry-evolution.orgpedia.in/ministry/fisheries-animal-husbandry-and-dairying/
+U179,National Security Council Secretariat,office,secur,2019-08-06,,U179,https://ministry-evolution.orgpedia.in/ministry/national-security-council-secretariat/
+U181,Ministry of Cooperation,ministry,land,2021-07-06,,U181,https://ministry-evolution.orgpedia.in/ministry/cooperation/
+P01,Ministry of States,ministry,gov,1947-08-15,1957-04-16,P01,https://ministry-evolution.orgpedia.in/ministry/states/
+P02,Ministry of Natural Resources and Scientific Research,ministry,sci,1947-08-15,1957-04-16,P02,https://ministry-evolution.orgpedia.in/ministry/natural-resources-and-scientific-research/
+P03,Ministry of Communications,ministry,infra,1947-08-15,1957-04-16,P03,https://ministry-evolution.orgpedia.in/ministry/communications-1947-1957/
+P04,Ministry of Commerce,ministry,econ,1947-08-15,1952-05-13,P04,https://ministry-evolution.orgpedia.in/ministry/commerce-1947-1952/
+P05,Ministry of Industry and Supply,ministry,econ,1947-08-15,1952-05-13,P05,https://ministry-evolution.orgpedia.in/ministry/industry-and-supply/
+P06,"Ministry of Works, Mines and Power",ministry,infra,1947-08-15,1952-05-13,P06,https://ministry-evolution.orgpedia.in/ministry/works-mines-and-power/

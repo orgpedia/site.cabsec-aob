@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en"><head><script>(function(){var s=location.pathname.split("/").filter(Boolean);if(/github\.io$/.test(location.hostname))s.shift();var n=location.pathname.slice(-1)==="/"?s.length:s.length-1;document.write('<base href="'+(n>0?"../".repeat(n):"./")+'">');})();</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Page not found · Evolution of Ministries</title><meta name="description" content="This page isn&#x27;t here."><meta name="robots" content="noindex">
+<meta property="og:site_name" content="orgpedia"><meta property="og:type" content="article"><meta property="og:title" content="Page not found · Evolution of Ministries"><meta property="og:description" content="This page isn&#x27;t here.">
+<meta property="og:image" content="https://ministry-evolution.orgpedia.in/img/og/docs.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Page not found · Evolution of Ministries">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image:alt" content="Page not found · Evolution of Ministries"><meta name="twitter:site" content="@orgpedia_in">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml"><link rel="icon" href="img/icon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="img/apple-touch-icon.png"><link rel="manifest" href="site.webmanifest"><meta name="theme-color" content="#000000"><link rel="alternate" type="application/atom+xml" title="Updates" href="feed.xml"><link rel="stylesheet" href="assets/site.css"><script>/* Microsoft Clarity (ui-requirements U75): only on the live site, not in the chart embedded in a ministry page, a local test or the video */
+if (location.hostname === "ministry-evolution.orgpedia.in" && window.top === window.self) (function(c,l,a,r,i,t,y){
+  c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+  t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+  y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+})(window, document, "clarity", "script", "zjomnmlpd1");</script></head>
+<body><header><div class="site-bar"><div class="site-in">
+<a href="https://www.orgpedia.in/" class="site-brand" title="orgpedia"><div class="site-op" aria-hidden="true"><p><span>o</span>p</p></div><div class="site-word"><img src="l-en.svg" width="201" height="45" alt="Orgpedia"></div></a><a class="site-title" href="">Evolution of Ministries</a>
+</div></div></header>
+<main><div class="crumbs"><a href="https://www.orgpedia.in/">Home</a><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 4l4 4-4 4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><a href="./">Ministries as cells</a><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 4l4 4-4 4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="here">Page not found</span></div>
+<h1>This page isn't here</h1><p class="meta" id="why">The address may have changed, or have a typing mistake.</p><div id="did"></div><div class="card"><label for="q"><b>Find a ministry</b> (any of its names, at any time)</label><br><input id="q" type="search" autocomplete="off" placeholder="education, railways, jal shakti…" style="font:inherit;width:100%;max-width:420px;margin-top:6px;padding:7px 10px;border:1px solid #d1d5db;border-radius:8px"><ul class="ix" id="found"></ul></div><h2>Or go to</h2><ul class="ix"><li><a href="./">The chart: India's ministries as cells, 1947 to today</a></li><li><a href="ministry/">The ministries and their histories</a></li><li><a href="data/">The data, to download</a></li><li><a href="about/">About this site</a></li></ul><p><a id="rep" href="https://github.com/orgpedia/site.cabsec-aob/issues/new">Report this broken link</a></p>
+<p class="srcnote">From the Government of India (Allocation of Business) Rules, 1961 and their amendments, as published by the Cabinet Secretariat (cabsec.gov.in), read by orgpedia. The readings of the older scanned gazettes have known gaps.</p>
+</main>
+<footer class="site-foot"><div class="in"><a href="https://www.orgpedia.in/"><img src="l-en.svg" width="201" height="45" alt="Orgpedia"></a><a href="https://www.orgpedia.in/disclaimer.html">Disclaimer</a><a href="https://github.com/orgpedia/site.cabsec-aob/issues">Report an error</a><a href="about/">About</a><a href="https://github.com/orgpedia/site.cabsec-aob">View on GitHub</a><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></div></footer><script>
+// the missing-address page (U79a): it reads the address asked for and helps, with links relative to the site's root (the <base> above)
+(function(){
+  var segs = location.pathname.split("/").filter(Boolean);
+  if (/github\.io$/.test(location.hostname)) segs.shift();   // orgpedia.github.io/<repository>/...
+  var path = segs.join("/") + (location.pathname.slice(-1) === "/" && segs.length ? "/" : "");
+  var $ = function(id){ return document.getElementById(id); };
+  var esc = function(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); };
+  try { if (window.clarity) { clarity("set", "missing", "/" + path); clarity("event", "404"); } } catch (e){}
+  $("rep").href = "https://github.com/orgpedia/site.cabsec-aob/issues/new?title=" + encodeURIComponent("Broken link: /" + path) + "&body=" + encodeURIComponent("This address gave 'page not found': " + location.href + "\nI came from: " + (document.referrer || "(unknown)"));
+  var m = path.match(/^amend\/(\d+)(\/.*)?$/);
+  if (m){ location.replace("amendment/" + m[1] + "/" + location.hash); return; }   // the old address of the amendment pages
+  fetch("data/names.json").then(function(r){ return r.json(); }).then(function(ix){
+    var words = function(s){ return s.toLowerCase().replace(/&/g, " and ").split(/[^a-z0-9]+/).filter(function(w){ return w.length > 2 && ["ministry","department","the","and","for","of"].indexOf(w) < 0; }); };
+    var near = function(a, b){   // a typing mistake: at most one edit in five letters (edukation ~ education)
+      if (Math.abs(a.length - b.length) > 2 || a.length < 4) return false;
+      var d = []; for (var i = 0; i <= a.length; i++){ d[i] = [i]; } for (var j = 1; j <= b.length; j++) d[0][j] = j;
+      for (i = 1; i <= a.length; i++) for (j = 1; j <= b.length; j++) d[i][j] = Math.min(d[i-1][j] + 1, d[i][j-1] + 1, d[i-1][j-1] + (a[i-1] === b[j-1] ? 0 : 1));
+      return d[a.length][b.length] <= Math.max(1, Math.floor(a.length / 5)); };
+    var item = function(u){ return '<li><a href="ministry/' + u[0] + '/">' + esc(u[1]) + '</a> <span>' + esc(u[2]) + '</span></li>'; };
+    var d = path.match(/^(amendment|rules)\/(\d+)/), mm = path.match(/^ministry\/([^/]+)/);
+    if (d && +d[2] > ix.last){
+      $("why").textContent = "There " + (d[1] === "rules" ? "are Rules pages" : "are amendment pages") + " for numbers up to " + ix.last + ".";
+      $("did").innerHTML = '<p>The latest: <a href="' + d[1] + '/' + ix.last + '/">' + (d[1] === "rules" ? "The Rules after amendment #" : "Amendment #") + ix.last + '</a>.</p>';
+    } else if (mm){
+      var q = words(mm[1]), scored = ix.units.map(function(u){ var w = words(u[3].join(" ")), s = 0; q.forEach(function(x){ if (w.indexOf(x) >= 0) s += 2; else if (w.some(function(y){ return y.indexOf(x) === 0 || x.indexOf(y) === 0 || near(x, y); })) s += 1; }); return [s, u]; })
+        .filter(function(x){ return x[0] > 0; }).sort(function(a, b){ return b[0] - a[0] || (/^since/.test(b[1][2]) - /^since/.test(a[1][2])) || a[1][1].length - b[1][1].length; }).slice(0, 4);
+      if (scored.length) $("did").innerHTML = "<p>Did you mean:</p><ul class='ix'>" + scored.map(function(x){ return item(x[1]); }).join("") + "</ul>";
+    }
+    var box = $("q"), out = $("found");
+    box.oninput = function(){ var q = words(box.value); if (!q.length){ out.innerHTML = ""; return; }
+      var hits = ix.units.filter(function(u){ var w = words(u[3].join(" ")); return q.every(function(x){ return w.some(function(y){ return y.indexOf(x) === 0 || near(x, y); }); }); }).slice(0, 12);
+      out.innerHTML = hits.length ? hits.map(item).join("") : "<li>No ministry by that name.</li>"; };
+    var g = path.match(/^ministry\/([^/]+)/); if (g){ box.value = g[1].replace(/-/g, " "); box.oninput(); }
+  }).catch(function(){});
+})();
+</script></body></html>
