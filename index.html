@@ -64,9 +64,8 @@
   .ev.sal .k{background:var(--blue-100);color:var(--blue-800)}
   .ev .d{color:var(--muted2);font-size:11px;display:block} .ev.cur .d,.term[aria-pressed="true"] .ty{color:var(--muted)}
   .ev.person .k{background:#f1f5f9;color:#475569}
-  .am{display:block;padding:0 14px 7px 15px;margin-top:-3px;font-size:12px;color:var(--muted2)}
-  .am a{color:var(--blue);text-decoration:none;display:inline-block;min-width:24px;min-height:24px;line-height:24px;text-align:center} .am a:hover{text-decoration:underline}   /* tap targets of 24 px (U73) */
-  .am a.doc{font-weight:600} .am a.doc::after{content:" ↗";font-weight:400}
+  .ev .d a{color:var(--blue);text-decoration:none;padding:4px 0} .ev .d a:hover{text-decoration:underline}   /* the padding makes taller tap targets, not wider ones (U73) */
+  .ev .d a.doc::after{content:" ↗"} .ev .d .cs{white-space:nowrap}
   /* stage */
   .stagewrap{padding:12px}
   .stage{position:relative;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:radial-gradient(ellipse at 50% 45%,#fff 0%,#f9fafb 60%,#f3f4f6 100%)}
@@ -324,17 +323,17 @@ function buildList(){
       b.innerHTML = `<span class="k">${KIND_LABEL[r.e.kind]}</span>${r.e.salient && r.e.story ? r.e.story : r.e.caption}<span class="d">${fmtDate(Date.parse(r.date))}</span>`; }
     b.onclick = () => { seek(r.t); };
     items.appendChild(b); els.push(b);
-    if (r.e && r.e.series > 0 && !(r.e.flags || []).includes("approx")){   // the amendment behind it, and its changes (U41)
-      const am = document.createElement("div"); am.className = "am"; const n = r.e.series, re = (r.e.flags || []).includes("reissue");
-      const cs = re ? [] : (r.e.changes || []).slice(0, 8);
-      am.innerHTML = `<a class="doc" href="amendment/${n}/" target="_blank" rel="noopener" title="The order, its pages and its changes">${re ? "Re-issue" : "Amendment"} #${n}</a>`
-        + (cs.length ? " · change " + cs.map(c => `<a href="amendment/${n}/#c${c}" target="_blank" rel="noopener">${c}</a>`).join(", ") + ((r.e.changes || []).length > 8 ? ", …" : "") : "");
-      items.appendChild(am);
-    } else if (r.e && r.e.series < 0){   // before 1961: the list of the Council of Ministers it was read from (U41a)
-      const src = (data.frames.find(f => f.series === r.e.series) || {}).source;
-      if (src){ const am = document.createElement("div"); am.className = "am";
-        am.innerHTML = `<a class="doc" href="${src.url}" target="_blank" rel="noopener" title="${src.title.replace(/"/g, "&quot;")}">Council of Ministers list, ${fmtDate(Date.parse(src.date || r.date))}</a>`;
-        items.appendChild(am); }
+    if (r.e){   // on the date line: the amendment behind it and its changes (U41), or before 1961 the Council of Ministers list (U41a)
+      const n = r.e.series, re = (r.e.flags || []).includes("reissue"); let x = "";
+      if (n > 0 && !(r.e.flags || []).includes("approx")){
+        const all = re ? [] : (r.e.changes || []), cs = all.slice(0, 8);
+        x = ` · <a class="doc" href="amendment/${n}/" target="_blank" rel="noopener" title="The order, its pages and its changes">${re ? "Re-issue" : "Amendment"} #${n}</a>`
+          + (cs.length ? ` · <span class="cs">change${cs.length > 1 ? "s" : ""} ` + cs.map(c => `<a href="amendment/${n}/#c${c}" target="_blank" rel="noopener">${c}</a>`).join(", ") + (all.length > 8 ? ", …" : "") + "</span>" : "");
+      } else if (n < 0){
+        const src = (data.frames.find(f => f.series === n) || {}).source;
+        if (src) x = ` · <a class="doc" href="${src.url}" target="_blank" rel="noopener" title="${src.title.replace(/"/g, "&quot;")}">Council of Ministers list</a>`;
+      }
+      if (x) b.querySelector(".d").insertAdjacentHTML("beforeend", x);
     }
   }
   const shown = player.dir.events.filter(e => !e.quiet).length;
