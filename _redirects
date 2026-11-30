@@ -1,0 +1,2 @@
+# Cloudflare Pages (ui-requirements U63, U79a): the old addresses of the amendment pages, redirected by the server
+/amend/* /amendment/:splat 301
